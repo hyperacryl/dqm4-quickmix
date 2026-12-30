@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>DQM4 QuickMix（新品で試す）</title>
+<body>
+<script>
+// 試すとき用。開くたびに試し用の記録を消し、はじめて使う人と同じ状態で始める。ふだんの記録（dqm4-haigou）には触らない
+const go = () => location.replace('../index.html?test');
+const req = indexedDB.deleteDatabase('dqm4-haigou-test');
+req.onsuccess = go;
+req.onerror = go;
+</script>
+</body>
+</html>
