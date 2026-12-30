@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>DQM4 QuickMix</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>DQM4 QuickMix</h1>
+  <nav class="tabs" aria-label="画面の切り替え">
+    <button type="button" data-tab="make" title="目標のモンスターを作る手順">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.7 0 6.8 5.7 6.8 10.4a6.8 7.2 0 0 1-13.6 0C5.2 8.7 8.3 3 12 3zM5.4 12.6l3.3 2.5 3.3-2.8 3.3 2.8 3.3-2.5"/></svg>作る
+    </button>
+    <button type="button" data-tab="stock" title="仲間にしたことのあるモンスターと、作ったモンスター">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v11H4zM4 8l2-4h12l2 4M10 12h4"/></svg>仲間
+    </button>
+    <button type="button" data-tab="data" title="モンスターとスキルの図鑑と、設定">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5zM5 10h14M5 14.5h14M10 10v9"/></svg>データ
+    </button>
+  </nav>
+</header>
+<main id="view"></main>
+<dialog id="detail" class="sheet detail" aria-label="詳細"></dialog>
+<dialog id="sheet" class="sheet"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript>JavaScript を有効にしてください。</noscript>
+<script src="yomi.js"></script>
+<script src="engine.js"></script>
+<script src="store.js"></script>
+<script src="local-data.js"></script>
+<script src="make.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# 書き出したデータは公開しない（上げるのはプログラムだけ）
+dqm4-data*.json
+dqm4-quickmix*.json
+# 自分用のデータ（公開しない）
+local-data.js
